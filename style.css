@@ -406,8 +406,7 @@ section {
 
 .polaroid-wall .polaroid:nth-child(1) { top:  -6%; left:  8%; transform: rotate(-3deg); }
 .polaroid-wall .polaroid:nth-child(2) { top:  -2%;  left:  52%; transform: rotate(4deg);  }
-.polaroid-wall .polaroid:nth-child(3) { top: 58%; right: 7%; transform: rotate(-3deg);  }
-.polaroid-wall .polaroid:nth-child(4) { top: 53%; left:  10%; transform: rotate(4deg); }
+.polaroid-wall .polaroid:nth-child(3) { top: 55%; right: 30%; transform: rotate(2deg);  }
 
  
 
