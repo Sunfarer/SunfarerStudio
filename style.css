@@ -280,8 +280,6 @@ section {
 }
 
 
-
-
 .polaroid {
     background: none;
     padding: 0;
@@ -301,7 +299,6 @@ section {
     height: auto;
     aspect-ratio: 4 / 5;              
     object-fit: contain;
-    
 }
  
 
@@ -312,14 +309,14 @@ section {
     justify-content: center;
     gap: 1.5rem;
     margin-top: 1.5rem;
-    text-align: left;
+    text-align: center;
 }
  
 .project .polaroid {
-    flex: 0 0 45%;
-    margin-left: -3.5rem;   
-    transform: rotate(-2deg);
+
 }
+.project .polaroid:nth-child(1) {flex: 0 0 45%; margin-left: -3.5rem; transform: rotate(-2deg);}
+.project .polaroid:nth-child(2) {flex: 0 0 45%; margin-right: -3.5rem; transform: rotate(2deg);}
  
 .project .polaroid img {
     aspect-ratio: 5 / 6;              
@@ -334,7 +331,66 @@ section {
     max-width: none;
     margin-inline: 0;
 }
- 
+
+.project__button {
+    display: flex;
+    width: 100%;
+    gap: 1rem;
+    margin-top: 1.6rem;
+    padding-left: 15%;
+    padding-right: 15%;
+}
+
+.project__button a {
+    flex: 1;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+
+    padding: 1rem;
+    border-radius: 15px;
+
+    background: var(--button);
+    text-decoration: none;
+    color: black;
+
+    box-shadow: 0 6px 0 rgba(0,0,0,.20);
+
+    transition: transform .18s ease, box-shadow .18s ease,
+    background .25s ease, color .25s ease;
+}
+
+.project__button a:hover, .project__button a:focus-visible {
+    transform: translateY(-5px);
+    box-shadow: 0 11px 0 rgba(0,0,0,.22);
+}
+
+.project__button a[href*="the-other-line"]:hover,
+.project__button a[href*="the-other-line"]:focus-visible {
+    background: #fff; color: #000;
+}
+
+.project__button a[href*="late-for-work"]:hover,
+.project__button a[href*="late-for-work"]:focus-visible {
+    background: #82699c; color: #fff;
+}
+
+.project__button a:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 rgba(0,0,0,.2);
+}
+
+.project__name {
+    padding-top: 20px;
+    font-family: 'Patrick Hand SC', cursive;
+    font-size: clamp(1rem, 2.2vw, 1.3rem);
+    line-height: 1.1;
+    color: var(--ink);
+}
+
 
 .polaroid-wall {
     position: relative;
