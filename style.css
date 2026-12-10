@@ -510,26 +510,63 @@ section {
     line-height: 1.1;
 }
 
- 
+.card__contact {
+    float: left;
+    width: 60%;
+}
 
-.contact-list {
-    list-style: none;
-    margin-top: 1.5rem;
-    display: grid;
-    gap: .75rem;
+.contact__button {
+    display: flex;
+    width: 30%;
+    gap: 1rem;
+    margin-top: 1.6rem;
+    margin-left: 0;
+    margin-right: 0;
 }
- 
-.contact-list a {
-    display: inline-block;
-    font-weight: 600;
+
+.contact__button a {
+    flex: 1;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+
+
+    height: 56px;
+    padding: 1rem;
+    border-radius: 15px;
+
+    background: var(--button);
     text-decoration: none;
-    border-bottom: 3px solid rgba(0, 0, 0, .25);
-    padding-bottom: 2px;
+    color: black;
+
+    box-shadow: 0 6px 0 rgba(0,0,0,.20);
+
+    transition: transform .18s ease, box-shadow .18s ease,
+    background .25s ease, color .25s ease;
 }
- 
-.contact-list a:hover,
-.contact-list a:focus-visible {
-    border-bottom-color: var(--ink);
+
+.contact__button a:hover, .contact__button a:focus-visible {
+    transform: translateY(-5px);
+    box-shadow: 0 11px 0 rgba(0,0,0,.22);
+}
+
+.contact__button a[href*="discord"]:hover,
+.contact__button a[href*="discord"]:focus-visible   { background: #5865f2; color: #fff; }
+
+.contact__button a[href*="itch"]:hover,
+.contact__button a[href*="itch"]:focus-visible      { background: #fa5c5c; color: #fff; }
+
+.contact__button a[href*="instagram"]:hover,
+.contact__button a[href*="instagram"]:focus-visible {
+    background: linear-gradient(45deg, #f9ce34, #ee2a7b 55%, #6228d7);
+    color: #fff;}
+
+.contact__button a:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 rgba(0,0,0,.2);
 }
  
 .site-footer {
